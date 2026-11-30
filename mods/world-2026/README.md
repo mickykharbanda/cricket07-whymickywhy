@@ -47,6 +47,7 @@ crests carry over from the OG + IPL pack. Commentary, stadiums and animations ar
 - Bangladesh: ODI tri-series squad (10 Oct 2026); Asian Games T20 squad (2 Sep 2026).
 - Afghanistan: multi-format squads (ICC, 1 Oct 2026). Zimbabwe: UAE tour squads (ICC, 9 Oct 2026).
 - Ireland: Namibia ODI tour (Oct 2026). Sri Lanka: T20I squad v Pakistan (2 Oct 2026).
+- Nepal: CAN ODI squad for the CWC League 2 tri-series in Oman (2 Oct 2026), Sandeep Lamichhane captain.
 - All sides: 2026 Men's T20 World Cup squads.
 - **South Africa, Pakistan, West Indies, and the Sri Lanka ODI picks** use the T20 World Cup 2026
   squad plus established 2026 ODI regulars, because no newer white-ball announcement could be
